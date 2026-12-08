@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智学网年度报告 · 在线交互演示</title>
+  <style>
+    :root {
+      --bg: #070913;
+      --card: rgba(255, 255, 255, 0.05);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent1: #38bdf8;
+      --accent2: #a855f7;
+      --accent3: #fb7185;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.16), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.18), transparent 42%),
+        radial-gradient(circle at 50% 90%, rgba(251, 113, 133, 0.14), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 20px;
+    }
+    .container {
+      width: 100%;
+      max-width: 960px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: #7dd3fc;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(28px, 4.5vw, 44px);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+      background: linear-gradient(120deg, #ffffff 0%, #bae6fd 50%, #e9d5ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.7;
+      max-width: 720px;
+      margin-bottom: 34px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+      margin-bottom: 28px;
+    }
+    .card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 28px;
+      border-radius: 22px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(18px);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      width: fit-content;
+    }
+    .tag-star {
+      background: rgba(56, 189, 248, 0.16);
+      color: #38bdf8;
+    }
+    .tag-wrapped {
+      background: rgba(251, 113, 133, 0.18);
+      color: #fb7185;
+    }
+    .card h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+      margin-bottom: 22px;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+    .card:hover .cta span {
+      transform: translateX(4px);
+    }
+    .cta span {
+      transition: transform 0.2s ease;
+    }
+    .footer-note {
+      color: #64748b;
+      font-size: 13px;
+      line-height: 1.6;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 20px;
+    }
+    .footer-note a {
+      color: #93c5fd;
+      text-decoration: none;
+    }
+    .footer-note a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">Zhixuewang Annual Report · Live Demo</div>
+    <h1>智学网高中三年年度总结报告</h1>
+    <p class="subtitle">
+      基于智学网全量历史考试与趋势图（2400×810 WebP 像素级精准位次反演）生成的双版本交互式离线 HTML 报告演示。以下示例已启用脱敏展示（隐藏学校署名与真实姓名）。
+    </p>
+
+    <section class="grid">
+      <a class="card" href="./智学网高中三年年度总结报告.html">
+        <div>
+          <span class="tag tag-star">Edition 01 · 深度年鉴</span>
+          <h2>暗夜星轨年鉴版</h2>
+          <p>
+            完整呈现三年全景指标、学科格局雷达、分学年春秋演进、真实位次战报、985 天考试日历脉冲、薄弱知识点攻克史，以及可自定义昵称与脱敏的 9:16 分享海报生成。
+          </p>
+        </div>
+        <div class="cta">立即打开交互年鉴 <span>→</span></div>
+      </a>
+
+      <a class="card" href="./智学网三年活力年度报告_Wrapped版.html">
+        <div>
+          <span class="tag tag-wrapped">Edition 02 · Replay / Wrapped</span>
+          <h2>活力故事流 Wrapped 版</h2>
+          <p>
+            致敬 Apple Music Replay × Spotify Wrapped 风格的 12 屏沉浸式故事流，支持自动轮播、键盘/点击切换、全景极简卡片墙与 9:16 离线长图导出。
+          </p>
+        </div>
+        <div class="cta">开启 12 屏故事流 <span>→</span></div>
+      </a>
+    </section>
+
+    <footer class="footer-note">
+      <span>由 <code>zhixue_annual_report.py</code> 纯本地数据驱动生成，零外部前端 CDN 依赖</span>
+      <span>使用方式与源码说明请见 <a href="https://github.com/SpeechlessFrog/zhixue-annual-report" target="_blank" rel="noopener">GitHub 仓库 README</a></span>
+    </footer>
+  </main>
+</body>
+</html>
