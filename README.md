@@ -5,6 +5,8 @@
 1. **暗夜星轨年鉴版**（`智学网高中三年年度总结报告.html`）：深度学业年鉴、分学年春秋回顾、985 天考试脉冲热力日历、知识点攻克史与 9:16 分享海报生成。
 2. **Replay / Wrapped 活力版**（`智学网三年活力年度报告_Wrapped版.html`）：致敬 Apple Music Replay × Spotify Wrapped 的 12 屏沉浸式故事流 + 全景极简卡片墙 + 9:16 离线分享图。
 
+> **不懂 Python 和 GitHub？** 强烈推荐直接使用专门为同学打造的 **[免安装一键可视化桌面版（Windows `.exe` / macOS `.app`）](https://github.com/SpeechlessFrog/zhixue-annual-report-easy/releases/latest)**：下载解压双击即可弹出图形界面，自动登录智学网并一键生成全部报告！
+>
 > **隐私保护提示**：本仓库不包含任何个人登录态（`auth.json`）、抓包文件（`*.har`、`captured_apis.json`）、原始接口缓存（`raw_export_data.json`）或个人成绩总表（`*.xlsx`）。在线演示 HTML 已使用 `--hide-school` 脱敏。
 
 ---
